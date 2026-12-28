@@ -4,7 +4,7 @@
 инфраструктура как код (Terraform) → настройка ВМ (Ansible) → контейнеризация (Docker)
 → CI/CD (GitHub Actions) → публикация образа в Yandex Container Registry → автодеплой на ВМ.
 
-Автор: **Skript111**
+Автор: **Евгений Шичков** (Skript111)
 
 ---
 
@@ -201,7 +201,7 @@ Ansible ставит Docker Engine + Compose plugin из официальног�
 ```bash
 curl -I http://<vm_external_ip>/           # 200 OK
 curl    http://<vm_external_ip>/healthz    # ok
-curl    http://<vm_external_ip>/           # страница «DevOps диплом: Skript111» + версия сборки
+curl    http://<vm_external_ip>/           # страница «DevOps диплом: Евгений Шичков» + версия сборки
 ```
 
 ### Шаг 7. Удаление / повторное развёртывание
