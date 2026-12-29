@@ -274,3 +274,28 @@ devops-diploma/ README.md (этот файл)
 6. **Секреты.** `YC_SA_KEY_JSON`, `VM_HOST`, `VM_USER`, `VM_SSH_KEY` хранятся только в GitHub Secrets
    (в логах маскируются `***`); в коде и в истории git ключей нет (`*.tfvars`, ключи, `.env` — в `.gitignore`).
 
+### Скриншоты и логи
+
+Приложение после деплоя — <http://51.250.86.16/> (страница, версия сборки `sha-3b7c1fa`):
+
+![Приложение: страница «DevOps диплом: Евгений Шичков»](docs/img/app.png)
+
+Прогоны CI/CD в GitHub Actions (все успешные):
+
+![Список прогонов CI/CD](docs/img/actions-list.png)
+
+Последний прогон CI/CD — job'ы `Build & push Docker image` и `Deploy to VM`:
+
+![Прогон CI/CD: build + deploy](docs/img/actions-run.png)
+
+Прогон Ansible — `ansible-playbook playbooks/docker.yml`:
+
+![Прогон Ansible](docs/img/actions-ansible.png)
+
+Текстовые логи прогонов (читаются без входа в GitHub):
+- [docs/logs/ci-cd-run-52266274352.log](docs/logs/ci-cd-run-52266274352.log) — `docker login` → `Login Succeeded`,
+  сборка, `docker push` (digest для `sha-3b7c1fa` и `latest`), на ВМ: `docker compose pull` → `Recreated` →
+  smoke-тест `curl /healthz` → `ok`, `docker compose ps` → `devops-app ... Up (healthy)`;
+- [docs/logs/ansible-run-52256685867.log](docs/logs/ansible-run-52256685867.log) — установка Docker Engine и
+  Compose plugin, запуск `hello-world`, проверка `docker version` / `docker compose version`.
+

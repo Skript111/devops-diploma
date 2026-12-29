@@ -1,0 +1,243 @@
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	﻿2026-12-28T08:27:25.3217033Z Current runner version: '2.338.2'
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3243632Z ##[group]Runner Image Provisioner
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3244718Z Hosted Compute Agent
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3245422Z Version: 20261207.648
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3246237Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3247076Z Build Date: 2026-12-07T12:11:09Z
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3247906Z Worker ID: {a18c0143-030d-42f6-a973-2c84549f4158}
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3248699Z Region: eastus2
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3249420Z Cloud: Azure
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3250490Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3252108Z ##[group]Operating System
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3252899Z Ubuntu
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3253828Z 26.04.1
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3254464Z LTS
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3255070Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3255692Z ##[group]Runner Image
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3256521Z Image: ***-26.04
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3257198Z Version: 20261214.36.1
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3258627Z Included Software: https://github.com/actions/runner-images/blob/***26/20261214.36/images/***/Ubuntu2604-Readme.md
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3260197Z Image Release: https://github.com/actions/runner-images/releases/tag/***26%2F20261214.36
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3261247Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3262597Z ##[group]GITHUB_TOKEN Permissions
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3265395Z Contents: read
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3266234Z Metadata: read
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3266868Z Packages: read
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3267539Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3269781Z Secret source: Actions
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3270816Z Cache mode: write
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3271947Z Prepare workflow directory
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3586820Z Prepare all required actions
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.3656424Z Getting action download info
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.6581583Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.8570736Z Complete job name: ansible-playbook playbooks/docker.yml
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9372502Z ##[group]Run actions/checkout@v4
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9373871Z with:
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9374599Z   repository: Skript111/yc-ansible
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9379109Z   token: ***
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9379743Z   ssh-strict: true
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9380448Z   ssh-user: git
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9381110Z   persist-credentials: true
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9381814Z   clean: true
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9382439Z   sparse-checkout-cone-mode: true
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9383224Z   fetch-depth: 1
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9383917Z   fetch-tags: false
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9384543Z   show-progress: true
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9385181Z   lfs: false
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9385776Z   submodules: false
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9386441Z   set-safe-directory: true
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9387068Z   allow-unsafe-pr-checkout: false
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:25.9388021Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0389376Z Syncing repository: Skript111/yc-ansible
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0392512Z ##[group]Getting Git version info
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0394388Z Working directory is '/home/runner/work/yc-ansible/yc-ansible'
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0396263Z [command]/usr/bin/git version
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0397336Z git version 2.56.1
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0402705Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0417069Z Temporarily overriding HOME='/home/runner/work/_temp/9ef1bf37-53b3-4234-bb78-0374d4d1c3da' before making global git config changes
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0419678Z Adding repository directory to the temporary git global config as a safe directory
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0421845Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/yc-ansible/yc-ansible
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0492276Z Deleting the contents of '/home/runner/work/yc-ansible/yc-ansible'
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0496371Z ##[group]Initializing the repository
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0500803Z [command]/usr/bin/git init /home/runner/work/yc-ansible/yc-ansible
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0607515Z hint: Using 'master' as the name for the initial branch. This default branch name
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0608873Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0609970Z hint: to use in all of your new repositories, which will suppress this warning,
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0611113Z hint: call:
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0611720Z hint:
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0612384Z hint: 	git config --global init.defaultBranch <name>
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0613403Z hint:
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0614425Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0615551Z hint: 'development'. The just-created branch can be renamed via this command:
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0616405Z hint:
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0617190Z hint: 	git branch -m <name>
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0617927Z hint:
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0618716Z hint: Disable this message with "git config set advice.defaultBranchName false"
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0639870Z Initialized empty Git repository in /home/runner/work/yc-ansible/yc-ansible/.git/
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0643201Z [command]/usr/bin/git remote add origin https://github.com/Skript111/yc-ansible
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0717248Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0719007Z ##[group]Disabling automatic garbage collection
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0720564Z [command]/usr/bin/git config --local gc.auto 0
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0777294Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0779142Z ##[group]Setting up auth
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0781278Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.0804268Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.1227042Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.1259526Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.1521464Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.1552382Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.1778447Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.1819688Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.1820817Z ##[group]Fetching the repository
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.1829185Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +3c47814894c85441c644f3ecd5f130c6cd0bdf7e:refs/remotes/origin/main
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.4358653Z From https://github.com/Skript111/yc-ansible
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.4360068Z  * [new ref]         3c47814894c85441c644f3ecd5f130c6cd0bdf7e -> origin/main
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.4365598Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.4366820Z ##[group]Determining the checkout info
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.4368646Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.4377885Z [command]/usr/bin/git sparse-checkout disable
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.4611297Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.4696705Z ##[group]Checking out the ref
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.4701261Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.4961009Z Switched to a new branch 'main'
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.4969646Z branch 'main' set up to track 'origin/main'.
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.4975850Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.5021549Z [command]/usr/bin/git log -1 --format=%H
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.5044995Z 3c47814894c85441c644f3ecd5f130c6cd0bdf7e
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.5366506Z ##[group]Run python3 -m pip install --upgrade pip
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.5368749Z ^[[36;1mpython3 -m pip install --upgrade pip^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.5370358Z ^[[36;1mpip install ansible-core^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.5410540Z shell: /usr/bin/bash -e {0}
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:26.5411949Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:28.1258726Z Defaulting to user installation because normal site-packages is not writeable
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:28.7305509Z Requirement already satisfied: pip in /usr/lib/python3/dist-packages (25.1.1)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:28.8050890Z Collecting pip
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:28.8458436Z   Downloading pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:28.8571509Z Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:28.9027945Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 62.5 MB/s eta 0:00:00
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:29.5020011Z Installing collected packages: pip
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:30.3198639Z Successfully installed pip-26.3.1
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.1286678Z Defaulting to user installation because normal site-packages is not writeable
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.2257334Z Collecting ansible-core
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.2640118Z   Downloading ansible_core-2.22.1-py3-none-any.whl.metadata (7.9 kB)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.2697543Z Requirement already satisfied: jinja2>=3.1.0 in /usr/lib/python3/dist-packages (from ansible-core) (3.1.6)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.2699579Z Requirement already satisfied: PyYAML>=5.1 in /usr/lib/python3/dist-packages (from ansible-core) (6.0.3)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.2702392Z Requirement already satisfied: cryptography in /usr/lib/python3/dist-packages (from ansible-core) (46.0.5)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.2705317Z Requirement already satisfied: packaging in /usr/lib/python3/dist-packages (from ansible-core) (26.0)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.2836479Z Collecting resolvelib<2.0.0,>=0.8.0 (from ansible-core)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.2918212Z   Downloading resolvelib-1.2.1-py3-none-any.whl.metadata (3.7 kB)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.3100087Z Requirement already satisfied: MarkupSafe>=2.0 in /usr/lib/python3/dist-packages (from jinja2>=3.1.0->ansible-core) (3.0.3)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.3219349Z Downloading ansible_core-2.22.1-py3-none-any.whl (2.5 MB)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.3875810Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.5/2.5 MB 51.6 MB/s  0:00:00
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.3951823Z Downloading resolvelib-1.2.1-py3-none-any.whl (18 kB)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:31.5092764Z Installing collected packages: resolvelib, ansible-core
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.6413560Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.6422458Z Successfully installed ansible-core-2.22.1 resolvelib-1.2.1
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7247008Z ##[group]Run mkdir -p ~/.ssh
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7247521Z ^[[36;1mmkdir -p ~/.ssh^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7248034Z ^[[36;1mprintf '%s\n' "$VM_SSH_KEY" > ~/.ssh/yc_diploma^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7248518Z ^[[36;1mchmod 600 ~/.ssh/yc_diploma^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7249028Z ^[[36;1mssh-keyscan -H "$VM_HOST" >> ~/.ssh/known_hosts^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7249503Z ^[[36;1mcat > inventory/hosts.yml <<EOF^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7249938Z ^[[36;1mall:^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7250301Z ^[[36;1m  children:^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7250674Z ^[[36;1m    app:^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7251031Z ^[[36;1m      hosts:^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7251438Z ^[[36;1m        diploma-vm:^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7251837Z ^[[36;1m          ansible_host: $VM_HOST^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7252317Z ^[[36;1m          ansible_user: $VM_USER^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7252804Z ^[[36;1m          ansible_ssh_private_key_file: ~/.ssh/yc_diploma^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7253576Z ^[[36;1mEOF^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7280122Z shell: /usr/bin/bash -e {0}
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7280582Z env:
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7281845Z   VM_HOST: ***
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7282291Z   VM_USER: ***
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7284252Z   VM_SSH_KEY: ***
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:32.7284638Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:34.5945108Z ##[group]Run ansible-playbook playbooks/docker.yml
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:34.5945656Z ^[[36;1mansible-playbook playbooks/docker.yml^[[0m
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:34.5969927Z shell: /usr/bin/bash -e {0}
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:34.5970410Z ##[endgroup]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:35.4475471Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:35.4476701Z PLAY [Подготовка ВМ к деплою приложения (Docker + Compose + окружение)] ********
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:35.4477589Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:35.4477924Z TASK [Gathering Facts] *********************************************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:39.5481038Z ok: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:39.5481513Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:27:39.5482512Z TASK [Обновить кеш apt] ********************************************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:12.2496644Z changed: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:12.2497486Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:12.2500572Z TASK [Установить базовые пакеты] ***********************************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:14.0429792Z ok: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:14.0430387Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:14.0431509Z TASK [Создать каталог для ключей apt] ******************************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:15.0422662Z ok: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:15.0423443Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:15.0424513Z TASK [Скачать официальный GPG-ключ Docker] *************************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:16.1387044Z [WARNING]: Module remote_tmp /root/.ansible/tmp did not exist and was created with a mode of 0700, this may cause issues when running as another user. To avoid this, create the remote_tmp dir with the correct permissions manually
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:16.1415096Z changed: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:16.1415455Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:16.1416155Z TASK [Подключить репозиторий Docker] *******************************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:37.9554169Z changed: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:37.9554666Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:28:37.9555451Z TASK [Установить Docker Engine и Compose plugin] *******************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:49.8331772Z changed: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:49.8332202Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:49.8333293Z TASK [Запустить docker и включить автозагрузку] ********************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:51.6847525Z ok: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:51.6847837Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:51.6848460Z TASK [Добавить пользователя в группу docker] ***********************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:52.7187568Z changed: [diploma-vm] => (item=***)
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:52.7187929Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:52.7188443Z TASK [Создать каталог приложения] **********************************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:53.5226091Z changed: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:53.5226585Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:53.5227158Z TASK [Положить скрипт логина в Container Registry] *****************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:57.7176336Z changed: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:57.7176749Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:29:57.7177421Z TASK [Проверить, что docker запущен] *******************************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:00.3243343Z ok: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:00.3243726Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:00.3244511Z TASK [Показать версию Docker] **************************************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:00.3658365Z ok: [diploma-vm] => {
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:00.3659202Z     "msg": [
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:00.3659764Z         "Server: Docker Engine - Community"
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:00.3660397Z     ]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:00.3660711Z }
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:00.3660897Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:00.3661441Z TASK [Проверить docker compose plugin] *****************************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:03.1342117Z ok: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:03.1342782Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:03.1343711Z TASK [Показать версию docker compose] ******************************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:03.1571760Z ok: [diploma-vm] => {
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:03.1572679Z     "msg": "Docker Compose version v5.8.1"
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:03.1573534Z }
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:03.1573721Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:03.1574319Z TASK [Запустить тестовый контейнер hello-world] ********************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.0709635Z ok: [diploma-vm]
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.0710029Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.0711138Z TASK [Проверить успешный запуск тестового контейнера] **************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.0915392Z ok: [diploma-vm] => {
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.1762032Z     "changed": false,
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.1762879Z     "msg": "Тестовый контейнер hello-world успешно запущен"
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.1763527Z }
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.1763736Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.1763981Z PLAY RECAP *********************************************************************
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.1764692Z diploma-vm                 : ok=17   changed=7    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.1765131Z 
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.1898690Z Post job cleanup.
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.2798393Z [command]/usr/bin/git version
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.2848436Z git version 2.56.1
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.2896559Z Temporarily overriding HOME='/home/runner/work/_temp/52b793af-f1fb-438e-96a1-2343c0ea99e8' before making global git config changes
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.2898172Z Adding repository directory to the temporary git global config as a safe directory
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.2903457Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/yc-ansible/yc-ansible
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.2947231Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.2987696Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.3267388Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.3294853Z http.https://github.com/.extraheader
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.3307652Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.3345136Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.3655571Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.3700454Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.4106643Z Cleaning up orphan processes
+ansible-playbook playbooks/docker.yml	UNKNOWN STEP	2026-12-28T08:30:07.4437016Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

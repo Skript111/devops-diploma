@@ -1,0 +1,843 @@
+Build & push Docker image	UNKNOWN STEP	﻿2026-12-28T09:29:46.1246506Z Current runner version: '2.338.2'
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1272981Z ##[group]Runner Image Provisioner
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1274006Z Hosted Compute Agent
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1274895Z Version: 20261207.648
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1275683Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1276650Z Build Date: 2026-12-07T12:11:09Z
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1277615Z Worker ID: ***9110dc4f-71c5-46a8-be5f-9e70a270da84***
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1279044Z Region: northcentralus
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1279780Z Cloud: Azure
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1280590Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1282277Z ##[group]Operating System
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1283081Z Ubuntu
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1283773Z 26.04.1
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1284467Z LTS
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1285144Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1285903Z ##[group]Runner Image
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1286732Z Image: ubuntu-26.04
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1287476Z Version: 20261214.36.1
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1289297Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1291083Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1292224Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1293731Z ##[group]GITHUB_TOKEN Permissions
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1295829Z Contents: read
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1296616Z Metadata: read
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1297329Z Packages: read
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1298205Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1300400Z Secret source: Actions
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1301585Z Cache mode: write
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1302507Z Prepare workflow directory
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1701293Z Prepare all required actions
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.1771321Z Getting action download info
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.4761980Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.6723861Z Complete job name: Build & push Docker image
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7610315Z ##[group]Run actions/checkout@v4
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7611329Z with:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7611925Z   repository: Skript111/devops-app
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7616022Z   token: ***
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7616568Z   ssh-strict: true
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7617132Z   ssh-user: git
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7617858Z   persist-credentials: true
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7618481Z   clean: true
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7619044Z   sparse-checkout-cone-mode: true
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7619683Z   fetch-depth: 1
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7620230Z   fetch-tags: false
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7620799Z   show-progress: true
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7621363Z   lfs: false
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7621889Z   submodules: false
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7622457Z   set-safe-directory: true
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7623085Z   allow-unsafe-pr-checkout: false
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7623958Z env:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7624486Z   REGISTRY: cr.yandex
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7625099Z   REGISTRY_ID: crpkt5uc3kb5s3vg4ftn
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7625767Z   IMAGE_NAME: devops-app
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.7626383Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.8811010Z Syncing repository: Skript111/devops-app
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.8814826Z ##[group]Getting Git version info
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.8817000Z Working directory is '/home/runner/work/devops-app/devops-app'
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.8820216Z [command]/usr/bin/git version
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.8833327Z git version 2.56.1
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.8859242Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.8877889Z Temporarily overriding HOME='/home/runner/work/_temp/635fac71-3ada-4632-b890-69baf70ba952' before making global git config changes
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.8882076Z Adding repository directory to the temporary git global config as a safe directory
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.8884792Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/devops-app/devops-app
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.8950492Z Deleting the contents of '/home/runner/work/devops-app/devops-app'
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.8960268Z ##[group]Initializing the repository
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.8962324Z [command]/usr/bin/git init /home/runner/work/devops-app/devops-app
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9088370Z hint: Using 'master' as the name for the initial branch. This default branch name
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9090540Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9091891Z hint: to use in all of your new repositories, which will suppress this warning,
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9092769Z hint: call:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9093521Z hint:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9094636Z hint: 	git config --global init.defaultBranch <name>
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9095853Z hint:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9097023Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9099077Z hint: 'development'. The just-created branch can be renamed via this command:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9100762Z hint:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9101777Z hint: 	git branch -m <name>
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9102893Z hint:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9104253Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9106471Z Initialized empty Git repository in /home/runner/work/devops-app/devops-app/.git/
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9113269Z [command]/usr/bin/git remote add origin https://github.com/Skript111/devops-app
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9169017Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9170069Z ##[group]Disabling automatic garbage collection
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9172892Z [command]/usr/bin/git config --local gc.auto 0
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9209655Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9211669Z ##[group]Setting up auth
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9219242Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9275447Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9824828Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:46.9860800Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.0222815Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.0262088Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.0548767Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.0589088Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.0590868Z ##[group]Fetching the repository
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.0599883Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +3b7c1faa0f7f36fe8ea870808789a90cd719a72b:refs/remotes/origin/main
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.2871293Z From https://github.com/Skript111/devops-app
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.2872810Z  * [new ref]         3b7c1faa0f7f36fe8ea870808789a90cd719a72b -> origin/main
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.2878420Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.2879698Z ##[group]Determining the checkout info
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.2881615Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.2887094Z [command]/usr/bin/git sparse-checkout disable
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.2944671Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3006936Z ##[group]Checking out the ref
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3012252Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3082153Z Switched to a new branch 'main'
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3088618Z branch 'main' set up to track 'origin/main'.
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3095269Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3141094Z [command]/usr/bin/git log -1 --format=%H
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3165873Z 3b7c1faa0f7f36fe8ea870808789a90cd719a72b
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3430681Z ##[group]Run echo "tag=sha-$***GITHUB_SHA::7***" >> "$GITHUB_OUTPUT"
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3431744Z ^[[36;1mecho "tag=sha-$***GITHUB_SHA::7***" >> "$GITHUB_OUTPUT"^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3472310Z shell: /usr/bin/bash -e ***0***
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3473192Z env:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3473710Z   REGISTRY: cr.yandex
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3474316Z   REGISTRY_ID: crpkt5uc3kb5s3vg4ftn
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3474970Z   IMAGE_NAME: devops-app
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3475556Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3745413Z ##[group]Run echo "$YC_SA_KEY_JSON" | docker login --username json_key --password-stdin "$REGISTRY"
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3746768Z ^[[36;1mecho "$YC_SA_KEY_JSON" | docker login --username json_key --password-stdin "$REGISTRY"^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3783841Z shell: /usr/bin/bash -e ***0***
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3784483Z env:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3784991Z   REGISTRY: cr.yandex
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3785583Z   REGISTRY_ID: crpkt5uc3kb5s3vg4ftn
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3786226Z   IMAGE_NAME: devops-app
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3803903Z   YC_SA_KEY_JSON: ***
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:47.3804511Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7664278Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7664955Z Login Succeeded
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7666734Z WARNING! Your credentials are stored unencrypted in '/home/runner/.docker/config.json'.
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7668939Z Configure a credential helper to remove this warning. See
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7669969Z https://docs.docker.com/go/credential-store/
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7670492Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7759689Z ##[group]Run IMAGE="$REGISTRY/$REGISTRY_ID/$IMAGE_NAME"
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7760253Z ^[[36;1mIMAGE="$REGISTRY/$REGISTRY_ID/$IMAGE_NAME"^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7760665Z ^[[36;1mTAG="sha-3b7c1fa"^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7761009Z ^[[36;1mdocker build \^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7761402Z ^[[36;1m  --build-arg BUILD_VERSION="$TAG" \^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7761927Z ^[[36;1m  --label "org.opencontainers.image.revision=$GITHUB_SHA" \^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7762420Z ^[[36;1m  -t "$IMAGE:$TAG" \^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7762788Z ^[[36;1m  -t "$IMAGE:latest" \^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7763135Z ^[[36;1m  .^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7763681Z ^[[36;1mdocker image inspect "$IMAGE:$TAG" --format '***.Id*** ***.Size*** bytes'^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7802166Z shell: /usr/bin/bash -e ***0***
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7802540Z env:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7802845Z   REGISTRY: cr.yandex
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7803185Z   REGISTRY_ID: crpkt5uc3kb5s3vg4ftn
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7803564Z   IMAGE_NAME: devops-app
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:48.7803916Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:49.7879281Z #0 building with "default" instance using docker driver
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:49.7879676Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:49.7879893Z #1 [internal] load build definition from Dockerfile
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:49.7880392Z #1 transferring dockerfile: 1.24kB done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:49.7880803Z #1 DONE 0.0s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:49.7881002Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:49.7881254Z #2 [auth] docker/dockerfile:pull token for registry-1.docker.io
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:49.7881776Z #2 DONE 0.0s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:49.7881980Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:49.7882311Z #3 resolve image config for docker-image://docker.io/docker/dockerfile:1
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.0475542Z #3 DONE 0.5s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.2183501Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.2185307Z #4 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.2186800Z #4 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.2219350Z #4 sha256:03f648a05b5780c2a0e4b43c93eb1838c6b9b32131b25f4199f42a788d106315 9.44MB / 15.19MB 0.2s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.4284476Z #4 sha256:03f648a05b5780c2a0e4b43c93eb1838c6b9b32131b25f4199f42a788d106315 15.19MB / 15.19MB 0.2s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.4286065Z #4 extracting sha256:03f648a05b5780c2a0e4b43c93eb1838c6b9b32131b25f4199f42a788d106315 0.1s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.4286876Z #4 DONE 0.4s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.5883844Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.5884511Z #5 [auth] library/nginx:pull token for registry-1.docker.io
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.7394580Z #5 DONE 0.0s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.7394964Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.7395377Z #6 [internal] load metadata for docker.io/library/nginx:stable-alpine
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:50.9724462Z #6 DONE 0.5s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.1335821Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.1336651Z #7 [internal] load .dockerignore
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.1337634Z #7 transferring context: 90B done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.1338297Z #7 DONE 0.0s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.8390158Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.8391684Z #8 [internal] load build context
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.8410989Z #8 transferring context: 4.44kB done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.8411569Z #8 DONE 0.0s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.8411776Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.8412410Z #9 [1/4] FROM docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.8413855Z #9 resolve docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce 0.0s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.8415281Z #9 sha256:c189d51be3ffb507101a27caab12bd75c111117d4e3a7ed27b783d072a72a4e5 1.21kB / 1.21kB 0.1s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.9931622Z #9 sha256:e38ccb9e54476267862ebe6b8e5d166e9158f9694a7a9c748e821aa20f350854 1.40kB / 1.40kB 0.1s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.9933662Z #9 sha256:4f92eff53a2dc28791a4fc31aeab84821eedd9d62c681b6ba58e404b5b8f6df0 4.36MB / 4.36MB 0.1s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.9935540Z #9 extracting sha256:4f92eff53a2dc28791a4fc31aeab84821eedd9d62c681b6ba58e404b5b8f6df0 0.1s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.9938032Z #9 sha256:39a3c6f8fe828c83a4334c379a0a3b35bd383c7692332ec191df78e10b405f8b 20.28MB / 20.28MB 0.1s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.9939438Z #9 sha256:5f0600ea5adb656a9d7f8f0ad9b3e2d863f165beb37b83fbbfadd010f3fa202c 404B / 404B 0.0s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.9940658Z #9 sha256:bc6d69485e49d20fc9a69612d2b015816661ba6eaed5b5ba023d50b8b21be5e2 963B / 963B 0.0s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.9941818Z #9 sha256:ef7bd89cd7e7008905111d91998c41b43d102413cbf80a3c5587f14a1b763154 628B / 628B 0.0s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:51.9942650Z #9 DONE 0.3s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.1706250Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.1707455Z #9 [1/4] FROM docker.io/library/nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.1710506Z #9 extracting sha256:ef7bd89cd7e7008905111d91998c41b43d102413cbf80a3c5587f14a1b763154 done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.1712419Z #9 extracting sha256:bc6d69485e49d20fc9a69612d2b015816661ba6eaed5b5ba023d50b8b21be5e2 done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.1714213Z #9 extracting sha256:5f0600ea5adb656a9d7f8f0ad9b3e2d863f165beb37b83fbbfadd010f3fa202c done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.1715917Z #9 extracting sha256:c189d51be3ffb507101a27caab12bd75c111117d4e3a7ed27b783d072a72a4e5 done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.1717949Z #9 extracting sha256:e38ccb9e54476267862ebe6b8e5d166e9158f9694a7a9c748e821aa20f350854 done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.1719732Z #9 extracting sha256:39a3c6f8fe828c83a4334c379a0a3b35bd383c7692332ec191df78e10b405f8b
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.3273838Z #9 extracting sha256:39a3c6f8fe828c83a4334c379a0a3b35bd383c7692332ec191df78e10b405f8b 0.3s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.3275656Z #9 DONE 0.6s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.5331603Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.5332681Z #10 [2/4] COPY nginx/default.conf /etc/nginx/conf.d/default.conf
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.5333402Z #10 DONE 0.0s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.5333639Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.5333872Z #11 [3/4] COPY site/ /usr/share/nginx/html/
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.5334448Z #11 DONE 0.0s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.5334680Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.5335462Z #12 [4/4] RUN sed -i "s|__BUILD_VERSION__|sha-3b7c1fa|g" /usr/share/nginx/html/index.html     && chmod -R a+rX /usr/share/nginx/html
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.5486754Z #12 DONE 0.2s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.6566385Z 
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.6567860Z #13 exporting to image
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.6569066Z #13 exporting layers 0.1s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.6570351Z #13 exporting manifest sha256:9a779f9d2fdb90a2c5a86bb7d0b9eedce6c305a7d480b5382f5333a16769563b done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.6571897Z #13 exporting config sha256:328b1f4660c143d25eccfcd4f2da75bd606ee1c23c41115f91f120e0ef8ce1b0 done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.6573616Z #13 exporting attestation manifest sha256:023d0ee9274941c6ed0f7d19da255f0446dc89ef1f73fec166d12ece1550558b done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.6575428Z #13 exporting manifest list sha256:17f3427edeb2b6c57cd3c468e2609dc750301123c9cd1876a2acb3f8a92244ec done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.6576744Z #13 naming to cr.yandex/crpkt5uc3kb5s3vg4ftn/devops-app:sha-3b7c1fa done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.6578856Z #13 unpacking to cr.yandex/crpkt5uc3kb5s3vg4ftn/devops-app:sha-3b7c1fa 0.0s done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.7548757Z #13 naming to cr.yandex/crpkt5uc3kb5s3vg4ftn/devops-app:latest done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.7549670Z #13 unpacking to cr.yandex/crpkt5uc3kb5s3vg4ftn/devops-app:latest done
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.7550367Z #13 DONE 0.2s
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8054464Z sha256:17f3427edeb2b6c57cd3c468e2609dc750301123c9cd1876a2acb3f8a92244ec 28526802 bytes
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8150388Z ##[group]Run IMAGE="$REGISTRY/$REGISTRY_ID/$IMAGE_NAME"
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8151190Z ^[[36;1mIMAGE="$REGISTRY/$REGISTRY_ID/$IMAGE_NAME"^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8151809Z ^[[36;1mTAG="sha-3b7c1fa"^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8152313Z ^[[36;1mdocker push "$IMAGE:$TAG"^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8152862Z ^[[36;1mdocker push "$IMAGE:latest"^[[0m
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8195844Z shell: /usr/bin/bash -e ***0***
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8196151Z env:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8196386Z   REGISTRY: cr.yandex
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8196677Z   REGISTRY_ID: crpkt5uc3kb5s3vg4ftn
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8197004Z   IMAGE_NAME: devops-app
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8197272Z ##[endgroup]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.8396096Z The push refers to repository [cr.yandex/crpkt5uc3kb5s3vg4ftn/devops-app]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.9425015Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.9425504Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.9425946Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.9426362Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.9426802Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.9427227Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.9427859Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.9428285Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.9428772Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.9429250Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.9429708Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:52.9430144Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.0418704Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.0420258Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.0420734Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.0421172Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.0421638Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.0422087Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.0422535Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.0422990Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.0423433Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.0423876Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.0424318Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.0424758Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.1416847Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.1417366Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.1418007Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.1418498Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.1418944Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.1419402Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.1419820Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.1420261Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.1420726Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.1421176Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.1421633Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.1422094Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.2417115Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.2417641Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.2418259Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.2418680Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.2419089Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.2419499Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.2419962Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.2420392Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.2420835Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.2421258Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.2421673Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.2422078Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.3416951Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.3418233Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.3419211Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.3419778Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.3420247Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.3433078Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.3433861Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.3434357Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.3435245Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.3435701Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.3436164Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.3436617Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.4418227Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.4419892Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.4420181Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.4420445Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.4420697Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.4421245Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.4421507Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.4421770Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.4422029Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.4422288Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.4422535Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.4422781Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.5422548Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.5423335Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.5423784Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.5424203Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.5424624Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.5425047Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.5425325Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.5425603Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.5425875Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.5426148Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.5426424Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.5427070Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.6414416Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.6415108Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.6416087Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.6416799Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.6417229Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.6417868Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.6418308Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.6418719Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.6419123Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.6419529Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.6419947Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.6420353Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.7414725Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.7416061Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.7416728Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.7417179Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.7418075Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.7418674Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.7419263Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.7419838Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.7420414Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.7421074Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.7421720Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.7422335Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.8417523Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.8418390Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.8418910Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.8419414Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.8419954Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.8420494Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.8420836Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.8421432Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.8421845Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.8422342Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.8422711Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9424027Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9424494Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9424867Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9425131Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9425507Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9425803Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9426094Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9426487Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9426758Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9427085Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9427453Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9427993Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:53.9428484Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.0424846Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.0425303Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.0425728Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.0426022Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.0426756Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.0427214Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.0452101Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.0452590Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.0452993Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.0453457Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.0453919Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.0454380Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.1416889Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.1417851Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.1418991Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.1420008Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.1420915Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.1421590Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.1422021Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.1422440Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.1422787Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.1423235Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.1423720Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.1424186Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.2416046Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.2416847Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.2417603Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.2419222Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.2419551Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.2420006Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.2420419Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.2420873Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.2421327Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.2421833Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.2422299Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.2422760Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.3419074Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.3420069Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.3421027Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.3421744Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.3422363Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.3422752Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.3423228Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.3423814Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.3424121Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.3424397Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.3424796Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.3425176Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.4424165Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.4424898Z 4f92eff53a2d: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.4425478Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.4425940Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.4426404Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.4426923Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.4427400Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.4428061Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.4428585Z ef7bd89cd7e7: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.4429199Z bc6d69485e49: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.4429726Z 5f0600ea5adb: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.4430289Z 39a3c6f8fe82: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.5419171Z 881fc932939e: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.5420544Z e38ccb9e5447: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.5421369Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.5421900Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.5422387Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.5422862Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.5423358Z c189d51be3ff: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.6416897Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.6418233Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.6418872Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:54.7424015Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:55.0418737Z 7a24044cf3bc: Pushed
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:55.1419055Z bafd522bda38: Pushed
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:55.3420569Z 3bafe56e2a61: Pushed
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:55.3421343Z eadf26bd4565: Pushed
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.7154792Z sha-3b7c1fa: digest: sha256:17f3427edeb2b6c57cd3c468e2609dc750301123c9cd1876a2acb3f8a92244ec size: 856
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.7312607Z The push refers to repository [cr.yandex/crpkt5uc3kb5s3vg4ftn/devops-app]
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.8326411Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.8328081Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.8328819Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.8330067Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.8330575Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.8331258Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.8332024Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.8332668Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.8333153Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.8333531Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.8333912Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.8334382Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.9328032Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.9328751Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.9329334Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.9329893Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.9330443Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.9330990Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.9331530Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.9332072Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.9332597Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.9333033Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.9333486Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:56.9333958Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.0326989Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.0329008Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.0329804Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.0330328Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.0330830Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.0331333Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.0331833Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.0332328Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.0332837Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.0333330Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.0333699Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.0334236Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.1326831Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.1329146Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.1329620Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.1330069Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.1330505Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.1330942Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.1331376Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.1331827Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.1332262Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.1332695Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.1333139Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.1333522Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.2324157Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.2324908Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.2325538Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.2326010Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.2326472Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.2326779Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.2327065Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.2327346Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.2327635Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.2328311Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.2328785Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.2329291Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.3330239Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.3330863Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.3331431Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.3332009Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.3332568Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.3333120Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.3333663Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.3334228Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.3334782Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.3335413Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.3335770Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.3336261Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.4328344Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.4328809Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.4329299Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.4329785Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.4330218Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.4330620Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.4330914Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.4331196Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.4331493Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.4331775Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.4332061Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.4333711Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.5323404Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.5324548Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.5325173Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.5325795Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.5326462Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.5327105Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.5328042Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.5328679Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.5329703Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.5330355Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.5330966Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.5331591Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.6328617Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.6329174Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.6329648Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.6330108Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.6330578Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.6331061Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.6331525Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.6331945Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.6332378Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.6332832Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.6333284Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.6333775Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.7331579Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.7332209Z 39a3c6f8fe82: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.7332566Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.7333031Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.7333507Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.7333960Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.7334409Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.7334681Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.7334944Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.7335297Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.7335762Z 4f92eff53a2d: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.7336213Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.8325202Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.8325827Z 4f92eff53a2d: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.8326404Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.8326944Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.8327297Z 39a3c6f8fe82: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.8328136Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.8328682Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.8329098Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.8329496Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.8329794Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.8330218Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.8330621Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.9329914Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.9330481Z 881fc932939e: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.9331109Z ef7bd89cd7e7: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.9331568Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.9332431Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.9333223Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.9333804Z bafd522bda38: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.9334310Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.9334891Z 3bafe56e2a61: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:57.9335578Z c189d51be3ff: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.0322527Z eadf26bd4565: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.0323509Z bafd522bda38: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.0324613Z bc6d69485e49: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.0325261Z 3bafe56e2a61: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.0325814Z c189d51be3ff: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.0326330Z e38ccb9e5447: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.0326845Z 881fc932939e: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.0327374Z ef7bd89cd7e7: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.0328038Z 7a24044cf3bc: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.0328490Z 5f0600ea5adb: Waiting
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.1329543Z e38ccb9e5447: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.1331089Z 7a24044cf3bc: Already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.1331927Z 5f0600ea5adb: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.1332527Z eadf26bd4565: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.1333011Z bc6d69485e49: Layer already exists
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.9053505Z latest: digest: sha256:17f3427edeb2b6c57cd3c468e2609dc750301123c9cd1876a2acb3f8a92244ec size: 856
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:58.9199622Z Post job cleanup.
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.0060471Z [command]/usr/bin/git version
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.0105784Z git version 2.56.1
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.0148612Z Temporarily overriding HOME='/home/runner/work/_temp/7b98a758-c689-44d1-8c84-fda77cd7a9f7' before making global git config changes
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.0150285Z Adding repository directory to the temporary git global config as a safe directory
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.0153835Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/devops-app/devops-app
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.0195669Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.0232638Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.0580985Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.0620308Z http.https://github.com/.extraheader
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.0633447Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.0671510Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.1003917Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.1049822Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.1514531Z Evaluate and set job outputs
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.1520470Z Set output 'tag'
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.1522334Z Cleaning up orphan processes
+Build & push Docker image	UNKNOWN STEP	2026-12-28T09:29:59.1985605Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Deploy to VM	UNKNOWN STEP	﻿2026-12-28T09:30:15.2972285Z Current runner version: '2.338.2'
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2989624Z ##[group]Runner Image Provisioner
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2990399Z Hosted Compute Agent
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2991211Z Version: 20261207.648
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2991744Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2992379Z Build Date: 2026-12-07T12:11:09Z
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2993117Z Worker ID: {43ae1429-dcb8-4971-9717-4823313e5e56}
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2993819Z Region: us-east-1
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2994395Z Cloud: AWS
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2994908Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2996263Z ##[group]Operating System
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2996816Z Ubuntu
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2997271Z 26.04.1
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2997723Z LTS
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2998167Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2998665Z ##[group]Runner Image
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2999246Z Image: ***-26.04
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.2999748Z Version: 20261214.36.1
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3000768Z Included Software: https://github.com/actions/runner-images/blob/***26/20261214.36/images/***/Ubuntu2604-Readme.md
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3001993Z Image Release: https://github.com/actions/runner-images/releases/tag/***26%2F20261214.36
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3002765Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3003735Z ##[group]GITHUB_TOKEN Permissions
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3005776Z Contents: read
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3006312Z Metadata: read
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3006845Z Packages: read
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3007284Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3009159Z Secret source: Actions
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3009927Z Cache mode: write
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3010602Z Prepare workflow directory
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3270973Z Prepare all required actions
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.3321081Z Getting action download info
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:15.5445724Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.1600745Z Complete job name: Deploy to VM
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2309285Z ##[group]Run actions/checkout@v4
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2310530Z with:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2311461Z   repository: Skript111/devops-app
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2318494Z   token: ***
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2319360Z   ssh-strict: true
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2320272Z   ssh-user: git
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2321176Z   persist-credentials: true
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2322185Z   clean: true
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2323085Z   sparse-checkout-cone-mode: true
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2324107Z   fetch-depth: 1
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2324952Z   fetch-tags: false
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2326004Z   show-progress: true
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2326930Z   lfs: false
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2327795Z   submodules: false
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2328741Z   set-safe-directory: true
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2329727Z   allow-unsafe-pr-checkout: false
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2330881Z env:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2331697Z   REGISTRY: cr.yandex
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2332703Z   REGISTRY_ID: crpkt5uc3kb5s3vg4ftn
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2333698Z   IMAGE_NAME: devops-app
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.2334746Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.3213527Z Syncing repository: Skript111/devops-app
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.3216998Z ##[group]Getting Git version info
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.3218688Z Working directory is '/home/runner/work/devops-app/devops-app'
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.3221005Z [command]/usr/bin/git version
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.3231228Z git version 2.56.1
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.3247263Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.3282818Z Temporarily overriding HOME='/home/runner/work/_temp/e28e79d8-fae9-45bb-a44a-6b0f6cb461c2' before making global git config changes
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.3286260Z Adding repository directory to the temporary git global config as a safe directory
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.3290144Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/devops-app/devops-app
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.3671534Z Deleting the contents of '/home/runner/work/devops-app/devops-app'
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.3678191Z ##[group]Initializing the repository
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.3679999Z [command]/usr/bin/git init /home/runner/work/devops-app/devops-app
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4649204Z hint: Using 'master' as the name for the initial branch. This default branch name
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4651117Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4652727Z hint: to use in all of your new repositories, which will suppress this warning,
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4654003Z hint: call:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4654824Z hint:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4655961Z hint: 	git config --global init.defaultBranch <name>
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4657054Z hint:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4658167Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4659675Z hint: 'development'. The just-created branch can be renamed via this command:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4660959Z hint:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4661798Z hint: 	git branch -m <name>
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4662767Z hint:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4663858Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4667467Z Initialized empty Git repository in /home/runner/work/devops-app/devops-app/.git/
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4681284Z [command]/usr/bin/git remote add origin https://github.com/Skript111/devops-app
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4727605Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4729356Z ##[group]Disabling automatic garbage collection
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4730761Z [command]/usr/bin/git config --local gc.auto 0
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4750897Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4752918Z ##[group]Setting up auth
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4755117Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.4778959Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.6181871Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.6204082Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.6370016Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.6390886Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.6558854Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.6580413Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.6581049Z ##[group]Fetching the repository
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.6585431Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +3b7c1faa0f7f36fe8ea870808789a90cd719a72b:refs/remotes/origin/main
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9370043Z From https://github.com/Skript111/devops-app
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9371301Z  * [new ref]         3b7c1faa0f7f36fe8ea870808789a90cd719a72b -> origin/main
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9374813Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9376060Z ##[group]Determining the checkout info
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9377027Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9378759Z [command]/usr/bin/git sparse-checkout disable
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9419928Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9439999Z ##[group]Checking out the ref
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9450036Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9504378Z Switched to a new branch 'main'
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9511648Z branch 'main' set up to track 'origin/main'.
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9514864Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9547677Z [command]/usr/bin/git log -1 --format=%H
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9563871Z 3b7c1faa0f7f36fe8ea870808789a90cd719a72b
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9714520Z ##[group]Run mkdir -p ~/.ssh
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9715091Z ^[[36;1mmkdir -p ~/.ssh^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9715820Z ^[[36;1mprintf '%s\n' "$VM_SSH_KEY" > ~/.ssh/deploy_key^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9716401Z ^[[36;1mchmod 600 ~/.ssh/deploy_key^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:16.9716859Z ^[[36;1mssh-keyscan -H "$VM_HOST" >> ~/.ssh/known_hosts^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:17.1950737Z shell: /usr/bin/bash -e {0}
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:17.1951293Z env:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:17.1951750Z   REGISTRY: cr.yandex
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:17.1952231Z   REGISTRY_ID: crpkt5uc3kb5s3vg4ftn
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:17.1952859Z   IMAGE_NAME: devops-app
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:17.1953564Z   VM_HOST: ***
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:17.1955971Z   VM_SSH_KEY: ***
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:17.1956447Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:20.9353918Z ##[group]Run scp -i ~/.ssh/deploy_key compose.yaml "$VM_USER@$VM_HOST:/opt/app/compose.yaml"
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:20.9354604Z ^[[36;1mscp -i ~/.ssh/deploy_key compose.yaml "$VM_USER@$VM_HOST:/opt/app/compose.yaml"^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:20.9384276Z shell: /usr/bin/bash -e {0}
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:20.9384666Z env:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:20.9384937Z   REGISTRY: cr.yandex
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:20.9385250Z   REGISTRY_ID: crpkt5uc3kb5s3vg4ftn
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:20.9385808Z   IMAGE_NAME: devops-app
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:20.9386368Z   VM_HOST: ***
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:20.9386618Z   VM_USER: ***
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:20.9386935Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0655191Z ##[group]Run ssh -i ~/.ssh/deploy_key "$VM_USER@$VM_HOST" 'bash -s' <<'EOSSH'
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0656342Z ^[[36;1mssh -i ~/.ssh/deploy_key "$VM_USER@$VM_HOST" 'bash -s' <<'EOSSH'^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0656806Z ^[[36;1m  set -euo pipefail^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0657120Z ^[[36;1m  cd /opt/app^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0657427Z ^[[36;1m^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0657852Z ^[[36;1m  # Логин в реестр IAM-токеном сервисного аккаунта ВМ (из metadata)^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0658218Z ^[[36;1m  sudo /usr/local/bin/cr-login.sh^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0658560Z ^[[36;1m^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0658866Z ^[[36;1m  # Скачиваем свежий образ и перезапускаем контейнер^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0659245Z ^[[36;1m  sudo docker compose pull^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0659587Z ^[[36;1m  sudo docker compose up -d --remove-orphans^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0659961Z ^[[36;1m  sudo docker image prune -f^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0660295Z ^[[36;1m^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0660698Z ^[[36;1m  # Smoke-тест: приложение должно отвечать на /healthz^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0661063Z ^[[36;1m  sleep 3^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0661407Z ^[[36;1m  curl -fsS http://127.0.0.1/healthz^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0661726Z ^[[36;1m^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0662002Z ^[[36;1m  sudo docker compose ps^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0662267Z ^[[36;1mEOSSH^[[0m
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0691149Z shell: /usr/bin/bash -e {0}
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0691581Z env:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0691840Z   REGISTRY: cr.yandex
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0692203Z   REGISTRY_ID: crpkt5uc3kb5s3vg4ftn
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0692527Z   IMAGE_NAME: devops-app
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0693177Z   VM_HOST: ***
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0693449Z   VM_USER: ***
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:24.0693762Z ##[endgroup]
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:25.7531768Z Login Succeeded
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:25.8606974Z  Image cr.yandex/crpkt5uc3kb5s3vg4ftn/devops-app:latest Pulling 
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9967248Z  3bafe56e2a61 Pulling fs layer 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9967832Z  39a3c6f8fe82 Pulling fs layer 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9969089Z  c189d51be3ff Pulling fs layer 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9969459Z  eadf26bd4565 Pulling fs layer 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9969883Z  e38ccb9e5447 Pulling fs layer 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9970305Z  bafd522bda38 Pulling fs layer 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9970826Z  bc6d69485e49 Pulling fs layer 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9971129Z  5f0600ea5adb Pulling fs layer 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9971468Z  881fc932939e Pulling fs layer 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9971762Z  4f92eff53a2d Pulling fs layer 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9972134Z  ef7bd89cd7e7 Pulling fs layer 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9972492Z  4f92eff53a2d Already exists 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9981895Z  5f0600ea5adb Already exists 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9984336Z  881fc932939e Already exists 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9988324Z  ef7bd89cd7e7 Already exists 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9989014Z  bc6d69485e49 Already exists 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9992155Z  39a3c6f8fe82 Already exists 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:26.9997207Z  c189d51be3ff Already exists 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:27.0000801Z  e38ccb9e5447 Already exists 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:27.1982334Z  7a24044cf3bc Download complete 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:27.1982845Z  3bafe56e2a61 Download complete 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:27.2971961Z  eadf26bd4565 Download complete 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:27.2972408Z  bafd522bda38 Download complete 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:27.2998612Z  eadf26bd4565 Pull complete 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:27.3398041Z  3bafe56e2a61 Pull complete 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:27.3402226Z  bafd522bda38 Pull complete 0B
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:27.3455870Z  Image cr.yandex/crpkt5uc3kb5s3vg4ftn/devops-app:latest Pulled 
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:27.4480018Z  Image cr.yandex/crpkt5uc3kb5s3vg4ftn/devops-app:latest Pulling 
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:27.9212611Z  Image cr.yandex/crpkt5uc3kb5s3vg4ftn/devops-app:latest Pulled 
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:27.9602378Z  Container devops-app Recreate 
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:28.1633885Z  Container devops-app Recreated 
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:28.1634301Z  Container devops-app Starting 
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:28.3085249Z  Container devops-app Started 
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:28.3639259Z Deleted Images:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:28.3640335Z untagged: sha256:c3ed4ce1f76a4beaf6283f57666ee33238eeefd9e1369612c691211427b31fbe
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:28.3641064Z deleted: sha256:c3ed4ce1f76a4beaf6283f57666ee33238eeefd9e1369612c691211427b31fbe
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:28.3641761Z deleted: sha256:7b6f128301250d6d85850533644ca34ea6e9709a0aae432fd9a09a103fbe5322
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:28.3642392Z deleted: sha256:bdcaa01c03024f2467919392de60b79068e9328acd86fb7afff6caee6c982d52
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:28.3642680Z 
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:28.3642824Z Total reclaimed space: 94.06kB
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.3729562Z ok
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.4554299Z NAME         IMAGE                                              COMMAND                  SERVICE   CREATED         STATUS                            PORTS
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.4564559Z devops-app   cr.yandex/crpkt5uc3kb5s3vg4ftn/devops-app:latest   "/docker-entrypoint.…"   app       4 seconds ago   Up 3 seconds (health: starting)   0.0.0.0:80->80/tcp, [::]:80->80/tcp
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.4695106Z Post job cleanup.
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5325991Z [command]/usr/bin/git version
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5366064Z git version 2.56.1
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5394717Z Temporarily overriding HOME='/home/runner/work/_temp/f48d6a94-9684-4464-b417-6c61b907e92b' before making global git config changes
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5395362Z Adding repository directory to the temporary git global config as a safe directory
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5399135Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/devops-app/devops-app
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5429475Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5452526Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5656878Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5677104Z http.https://github.com/.extraheader
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5686222Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5710314Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5901262Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.5921154Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.6203074Z Cleaning up orphan processes
+Deploy to VM	UNKNOWN STEP	2026-12-28T09:30:31.6463122Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
