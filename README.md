@@ -231,3 +231,46 @@ devops-app/     site/index.html nginx/default.conf Dockerfile .dockerignore comp
 devops-diploma/ README.md (этот файл)
 ```
 
+---
+
+## 6. Как проверить работу (чек-лист эксперту)
+
+Все репозитории публичные, доступ к облаку Yandex Cloud не требуется.
+
+1. **Приложение работает.** Открыть <http://51.250.86.16/> — страница «DevOps диплом: Евгений Шичков»,
+   внизу её — версия сборки (`sha-…`). Health-check: <http://51.250.86.16/healthz> → `ok`.
+2. **Инфраструктура в Terraform.** Репозиторий [`yc-terraform`](https://github.com/Skript111/yc-terraform):
+   `network.tf` (VPC + подсеть + security group), `instance.tf` (ВМ, SSH-ключ через metadata),
+   `registry.tf`, `iam.tf` (сервисные аккаунты и роли), `versions.tf` (S3-backend состояния), `outputs.tf`;
+   инструкция по bootstrap и развёртыванию — в README репозитория и в разделе 4 выше.
+   `terraform plan -destroy` показывает `Plan: 0 to add, 0 to change, 9 to destroy` — инфраструктура
+   удаляется Terraform'ом (ВМ пересоздавалась Terraform'ом в ходе работы).
+3. **Ansible.** Репозиторий [`yc-ansible`](https://github.com/Skript111/yc-ansible):
+   `playbooks/docker.yml` — Docker Engine + Compose plugin, каталог `/opt/app`, скрипт `cr-login.sh`,
+   проверка `docker version` / `docker compose version` / тестовый контейнер `hello-world`.
+   Успешный прогон: [Actions run 52256685867](https://github.com/Skript111/yc-ansible/actions/runs/52256685867).
+4. **Контейнеризация и образ.** Репозиторий [`devops-app`](https://github.com/Skript111/devops-app):
+   `Dockerfile` (nginx + статика + HEALTHCHECK), `compose.yaml`, `nginx/default.conf`, `site/index.html`.
+   Сборка и публикация образа — в логах job `build` (шаги «Login to Yandex Container Registry»,
+   «Build Docker image», «Push image to Yandex Container Registry»), например
+   [run 52266274352](https://github.com/Skript111/devops-app/actions/runs/52266274352).
+   Фактический результат публикации — список образов реестра:
+
+   ```
+   $ yc container image list --registry-id crpkt5uc3kb5s3vg4ftn
+   | crp9a48ptrfb5n7ll1aj | 2026-12-28 09:29:56 | crpkt5uc3kb5s3vg4ftn/devops-app | latest, sha-3b7c1fa | 27.2 MB |
+   | crpc8119l3eaqhf03t0n | 2026-12-28 09:18:34 | crpkt5uc3kb5s3vg4ftn/devops-app | sha-d116a25         | 27.2 MB |
+   ```
+
+   > Анонимный `docker pull` из Yandex Container Registry невозможен: доступ закрыт IAM
+   > (роль `container-registry.images.puller` у сервисного аккаунта ВМ). Поэтому проверка —
+   > по логам CI (`docker push`, digest образа) и списку выше; работающий контейнер на ВМ
+   > запущен именно из `cr.yandex/crpkt5uc3kb5s3vg4ftn/devops-app:latest`.
+
+5. **CI/CD.** `devops-app/.github/workflows/ci-cd.yml`: job `build` (на любой push — сборка и публикация
+   в реестр с тегами `sha-<7>` и `latest`) и job `deploy` (на push в `main` — `scp compose.yaml`,
+   `docker compose pull && up -d`, smoke-тест `/healthz`). После push в `main` версия сборки на странице
+   меняется: последний коммит `3b7c1fa` → на странице `sha-3b7c1fa`.
+6. **Секреты.** `YC_SA_KEY_JSON`, `VM_HOST`, `VM_USER`, `VM_SSH_KEY` хранятся только в GitHub Secrets
+   (в логах маскируются `***`); в коде и в истории git ключей нет (`*.tfvars`, ключи, `.env` — в `.gitignore`).
+
